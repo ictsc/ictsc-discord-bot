@@ -7,7 +7,7 @@ use crate::bot::helpers::channels::GuildChannelDefinition;
 use crate::bot::helpers::channels::GuildChannelDefinitionBuilder;
 use crate::bot::Bot;
 
-static STAFF_CATEGORY_NAME: &str = "ICTSC2025 Staff";
+static STAFF_CATEGORY_NAME: &str = "ICTSC2026 Staff";
 
 // Discordの使い方を案内するread-onlyなチャンネル
 static HELP_CHANNEL_NAME: &str = "help";
